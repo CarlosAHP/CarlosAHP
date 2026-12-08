@@ -1,165 +1,94 @@
-# ¡Hola! Soy Carlos Alfonso 👋
+# Carlos Alfonso
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=667eea&center=true&vCenter=true&width=600&lines=Armonizando+c%C3%B3digo%2C+compilando+melod%C3%ADas.;Desarrollador+de+software+apasionado;Construyendo+soluciones+eficientes" alt="Typing SVG" />
-</div>
+**QA Backend · Automatización de APIs**
+
+Backend QA Engineer · API test automation · data reconciliation
+
+Verifico servicios backend por el contrato HTTP y por los datos que devuelven: código de estado, cuerpo, casos negativos y diferencias entre fuentes. Automatizo esa verificación para que el fallo quede en un reporte, con el request y la respuesta, antes de llegar a quien usa el sistema.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlos-hernandez-34163a1a8/)
+[![Email](https://img.shields.io/badge/Email-alfonsocarlos200@gmail.com-444?style=flat&logo=gmail&logoColor=white)](mailto:alfonsocarlos200@gmail.com)
+
+Abierto a roles de **QA Backend**, **SDET** y automatización de APIs.
 
 ---
 
+## Qué reviso en un backend
+
+| Riesgo | Cómo lo cubro |
+| --- | --- |
+| El contrato HTTP cambió | Status, cuerpo y campos obligatorios en cada operación |
+| El caso feliz es el único que pasa | Escenarios negativos (datos vacíos, error esperado) junto al flujo correcto |
+| Nadie entiende el fallo | Gherkin para el escenario y reporte Serenity con request y respuesta |
+| Dos fuentes no coinciden | Conciliación campo a campo, con tolerancia y reporte solo de diferencias |
+| El API no se puede leer | Colección de Postman alineada a los mismos casos que el código |
+
+---
+
+## Trabajo que lo demuestra
+
+### [Automatización de API con Rest Assured](https://github.com/CarlosAHP/QA_carlosalfonso)
+
+Suite sobre una API REST pública. Cubre listar, crear, actualizar y borrar, más el registro sin datos obligatorios y su error.
+
+Java 17 · Rest Assured 5 · Serenity BDD · Screenplay · Cucumber · JUnit 5 · Maven · Postman
+
+Los escenarios viven en Gherkin. Las acciones y las validaciones están separadas (Tasks y Questions), así que un caso nuevo no reescribe toda la suite. El reporte de Serenity deja el HTTP completo de cada paso.
+
+### [Conciliación Excel contra Supabase](https://github.com/CarlosAHP/Pandas_Excel_comparacion)
+
+Compara el desglose financiero de un estado de cuenta en Excel contra las cotizaciones en Supabase. Marca coincidencias y diferencias por unidad, con tolerancia de redondeo de ±0.01, y exporta un reporte solo con lo que hay que revisar.
+
+Python · pandas · Supabase · mapeo de campos en YAML · GitHub Actions
+
+Es el mismo trabajo de QA de datos que se hace cuando un backend y un archivo de negocio no cuentan lo mismo.
+
+### [API de laboratorio clínico](https://github.com/CarlosAHP/AppLaBackend)
+
+API REST en Flask con PostgreSQL y autenticación JWT: pacientes, resultados, reportes y pagos. Incluye pruebas de integración de endpoints y documentación por recurso.
+
+Python · Flask · PostgreSQL · JWT
+
+Construir el servicio y probarlo es lo que permite leer un fallo desde el contrato y desde el código, no solo desde Postman.
+
+---
+
+## Stack que uso para calidad
+
+**Automatización**  
+![Java](https://img.shields.io/badge/Java_17-007396?style=flat&logo=openjdk&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=flat&logo=junit5&logoColor=white)
+![Rest Assured](https://img.shields.io/badge/Rest_Assured-5-8A2BE2?style=flat)
+![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=flat&logo=cucumber&logoColor=white)
+![Serenity](https://img.shields.io/badge/Serenity_BDD-Screenplay-5C2D91?style=flat)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+
+**APIs y datos**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+
+**Entrega**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+
+También he construido APIs en [Java](https://github.com/CarlosAHP/web_api_empleado_java) y [C#](https://github.com/CarlosAHP/web_api_Empleados). Ese contexto sirve para probar el contrato conociendo cómo está armado el servicio.
+
+---
+
+## Actividad
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CarlosAHP&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true" alt="Estadísticas de GitHub de Carlos Alfonso" />
+  <img src="https://github-readme-stats.vercel.app/api?username=CarlosAHP&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true&hide_title=true&hide=issues" alt="Estadísticas de GitHub de Carlos Alfonso" />
   <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosAHP&layout=compact&langs_count=8&theme=dracula&hide_border=true" alt="Lenguajes más usados por Carlos Alfonso"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosAHP&layout=compact&langs_count=6&theme=dracula&hide_border=true" alt="Lenguajes más usados por Carlos Alfonso" />
 </div>
 
 ---
 
-## 🚀 Sobre Mí
+## Contacto
 
-> *Desarrollador de software enfocado en construir soluciones eficientes y mantenibles.*
-
-- 🔭 **Actualmente trabajando en:** Sistemas backend escalables y APIs robustas
-- 🌱 **Aprendiendo:** Arquitecturas de microservicios y DevOps
-- 👯 **Colaborando en:** Proyectos de código abierto
-- 💬 **Pregúntame sobre:** Backend, APIs, Bases de datos, Arquitectura de software
-- ⚡ **Dato curioso:** Armonizo código y compilo melodías 🎵
-- 🎯 **Objetivo:** Crear sistemas que evolucionen sin romperse
-
----
-
-## 🛠️ Stack Tecnológico
-
-### 💻 Lenguajes de Programación
-<p align="left">
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="50" height="50" alt="Java"/> 
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="50" height="50" alt="Python"/> 
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="50" height="50" alt="JavaScript"/> 
-  </a>
-  <a href="https://www.cplusplus.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="50" height="50" alt="C++"/> 
-  </a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="50" height="50" alt="C"/> 
-  </a>
-</p>
-
-### 🎨 Frontend
-<p align="left">
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="50" height="50" alt="React"/> 
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="50" height="50" alt="HTML5"/> 
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="50" height="50" alt="CSS3"/> 
-  </a>
-</p>
-
-### ⚙️ Backend y Frameworks
-<p align="left">
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="50" height="50" alt="Node.js"/> 
-  </a>
-  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" width="50" height="50" alt="Flask"/> 
-  </a>
-</p>
-
-### 🗄️ Bases de Datos
-<p align="left">
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="50" height="50" alt="MongoDB"/> 
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="50" height="50" alt="MySQL"/> 
-  </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="50" height="50" alt="PostgreSQL"/> 
-  </a>
-  <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" width="50" height="50" alt="MariaDB"/> 
-  </a>
-</p>
-
-*Experiencia en modelado relacional, consultas optimizadas y ORMs.*
-
-### 🔧 Herramientas y Control de Versiones
-<p align="left">
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="50" height="50" alt="Git"/> 
-  </a>
-  <a href="https://github.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="50" height="50" alt="GitHub"/> 
-  </a>
-</p>
-
----
-
-## 📈 Actividad en GitHub
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=CarlosAHP&theme=dracula&hide_border=true" alt="GitHub Activity Graph" />
-</div>
-
----
-
-## 🏆 Logros y Estadísticas
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=CarlosAHP&theme=dracula&no-frame=true&column=7" alt="GitHub Trophies" />
-</div>
-
----
-
-## 💡 Filosofía de Desarrollo
-
-> *"Me gusta diseñar sistemas que evolucionen sin romperse"*
-
-- 🎯 **Claridad sobre complejidad:** Creo en la claridad del código más que en la complejidad innecesaria
-- 🔄 **Evolución continua:** Sistemas que crecen y se adaptan
-- 🎵 **Armonía técnica:** Armonizo código y compilo melodías
-- 🚀 **Escalabilidad:** Soluciones que crecen con el negocio
-- 🛡️ **Calidad:** Código mantenible y bien documentado
-
----
-
-## 🤝 Conecta Conmigo
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/carlos-hernandez-34163a1a8/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/CarlosAHP" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="mailto:alfonsocarlos200@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</div>
-
----
-
-## 📊 Contribuciones Recientes
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CarlosAHP&theme=dracula&hide_border=true" alt="GitHub Streak Stats" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=CarlosAHP&style=flat-square&color=667eea" alt="Profile Views" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer" />
-</div>
-****
+[LinkedIn](https://www.linkedin.com/in/carlos-hernandez-34163a1a8/) · [alfonsocarlos200@gmail.com](mailto:alfonsocarlos200@gmail.com) · [github.com/CarlosAHP](https://github.com/CarlosAHP)
