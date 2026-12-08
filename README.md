@@ -55,25 +55,52 @@ Construir el servicio y probarlo es lo que permite leer un fallo desde el contra
 
 ## Stack que uso para calidad
 
-**Automatización**  
-![Java](https://img.shields.io/badge/Java_17-007396?style=flat&logo=openjdk&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=flat&logo=junit5&logoColor=white)
-![Rest Assured](https://img.shields.io/badge/Rest_Assured-5-8A2BE2?style=flat)
-![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=flat&logo=cucumber&logoColor=white)
-![Serenity](https://img.shields.io/badge/Serenity_BDD-Screenplay-5C2D91?style=flat)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+**Automatización**
 
-**APIs y datos**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+<table>
+  <tr>
+    <td align="center" width="88"><img src="https://cdn.simpleicons.org/openjdk/437291" width="40" height="40" alt="Java" /><br/>Java 17</td>
+    <td align="center" width="88"><img src="https://cdn.simpleicons.org/junit5/25A162" width="40" height="40" alt="JUnit 5" /><br/>JUnit 5</td>
+    <td align="center" width="88"><img src="assets/rest-assured.svg" width="40" height="40" alt="Rest Assured" /><br/>Rest Assured</td>
+    <td align="center" width="88"><img src="https://cdn.simpleicons.org/cucumber/23D96C" width="40" height="40" alt="Cucumber" /><br/>Cucumber</td>
+    <td align="center" width="88"><img src="assets/serenity.svg" width="40" height="40" alt="Serenity BDD" /><br/>Serenity</td>
+    <td align="center" width="88"><img src="https://cdn.simpleicons.org/apachemaven/C71A36" width="40" height="40" alt="Maven" /><br/>Maven</td>
+    <td align="center" width="88"><img src="https://cdn.simpleicons.org/postman/FF6C37" width="40" height="40" alt="Postman" /><br/>Postman</td>
+  </tr>
+</table>
 
-**Entrega**  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+**APIs y datos**
+
+<table>
+  <tr>
+    <td align="center" width="88"><img src="https://cdn.simpleicons.org/python/3776AB" width="40" height="40" alt="Python" /><br/>Python</td>
+    <td align="center" width="88">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/flask/FFFFFF" />
+        <img src="https://cdn.simpleicons.org/flask/000000" width="40" height="40" alt="Flask" />
+      </picture>
+      <br/>Flask
+    </td>
+    <td align="center" width="88"><img src="https://cdn.simpleicons.org/postgresql/4169E1" width="40" height="40" alt="PostgreSQL" /><br/>PostgreSQL</td>
+    <td align="center" width="88"><img src="https://cdn.simpleicons.org/supabase/3ECF8E" width="40" height="40" alt="Supabase" /><br/>Supabase</td>
+    <td align="center" width="88">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pandas/E70488" />
+        <img src="https://cdn.simpleicons.org/pandas/150458" width="40" height="40" alt="pandas" />
+      </picture>
+      <br/>pandas
+    </td>
+  </tr>
+</table>
+
+**Entrega**
+
+<table>
+  <tr>
+    <td align="center" width="88"><img src="https://cdn.simpleicons.org/git/F05032" width="40" height="40" alt="Git" /><br/>Git</td>
+    <td align="center" width="88"><img src="https://cdn.simpleicons.org/githubactions/2088FF" width="40" height="40" alt="GitHub Actions" /><br/>Actions</td>
+  </tr>
+</table>
 
 También he construido APIs en [Java](https://github.com/CarlosAHP/web_api_empleado_java) y [C#](https://github.com/CarlosAHP/web_api_Empleados). Ese contexto sirve para probar el contrato conociendo cómo está armado el servicio.
 
@@ -82,9 +109,9 @@ También he construido APIs en [Java](https://github.com/CarlosAHP/web_api_emple
 ## Actividad
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CarlosAHP&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true&hide_title=true&hide=issues" alt="Estadísticas de GitHub de Carlos Alfonso" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=CarlosAHP&show_icons=true&theme=dracula&hide_border=true" alt="Estadísticas de GitHub de Carlos Alfonso" />
   <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarlosAHP&layout=compact&langs_count=6&theme=dracula&hide_border=true" alt="Lenguajes más usados por Carlos Alfonso" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=CarlosAHP&layout=compact&langs_count=6&theme=dracula&hide_border=true" alt="Lenguajes más usados por Carlos Alfonso" />
 </div>
 
 ---
